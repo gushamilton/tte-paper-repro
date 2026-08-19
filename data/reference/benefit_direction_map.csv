@@ -1,0 +1,107 @@
+pair_id,trial_name,outcome,benefit_direction,benefit_direction_label
+1,PreVent,SpO₂<80%,-1,lower ratio is benefit
+2,ROCKET AF-Althunian,Stroke,-1,lower ratio is benefit
+3,EORTC,OS,-1,lower ratio is benefit
+4,IDEA,OS,-1,lower ratio is benefit
+5,DOPPS,Mortality,-1,lower ratio is benefit
+6,NCT00478205,Mortality,-1,lower ratio is benefit
+7,ACST-2,Stroke,-1,lower ratio is benefit
+8,ACST-1,Stroke,-1,lower ratio is benefit
+9,SONIC,Treatment failure,-1,lower ratio is benefit
+10,SONIC2,Treatment failure,-1,lower ratio is benefit
+11,VALIDATE,Mortality,-1,lower ratio is benefit
+12,CLEAR-Yiu,PASI >90,1,higher ratio is benefit
+13,SWEFOT,Good response,1,higher ratio is benefit
+14,GRADE,HbA1c>7,-1,lower ratio is benefit
+15,GRADE,HbA1c>7,-1,lower ratio is benefit
+16,GRADE,HbA1c>7,-1,lower ratio is benefit
+17,MERINO,Mortality,-1,lower ratio is benefit
+18,CHAARTED,OS,-1,lower ratio is benefit
+19,COST,OS,-1,lower ratio is benefit
+20,EMPA-REG-Jang,MACE ,-1,lower ratio is benefit
+21,ORALS,New malignancy,-1,lower ratio is benefit
+22,TASTE,Mortality,-1,lower ratio is benefit
+23,PARSIFAL,OS,-1,lower ratio is benefit
+24,NCT03275311,OS,-1,lower ratio is benefit
+25,COIITSS,Mortality,-1,lower ratio is benefit
+26,ACCORD,MACE ,-1,lower ratio is benefit
+27,SPRINT,MACE ,-1,lower ratio is benefit
+28,PALOMA-2,Time to Next Treatment,-1,lower ratio is benefit
+29,AMPLIFY,VTE / VTE Related Death ,-1,lower ratio is benefit
+30,RE-COVER II,VTE / VTE Related Death ,-1,lower ratio is benefit
+31,Hokusai-VTE,VTE / VTE Related Death ,-1,lower ratio is benefit
+32,EINSTEIN-DVT,VTE ,-1,lower ratio is benefit
+33,EINSTEIN-PE,VTE ,-1,lower ratio is benefit
+34,PALOMA-3,OS,-1,lower ratio is benefit
+35,PALOMA-2,OS,-1,lower ratio is benefit
+36,MONALEESA-2,OS,-1,lower ratio is benefit
+37,CLEOPATRA,OS,-1,lower ratio is benefit
+38,EMILIA,OS,-1,lower ratio is benefit
+39,RIBBON-1,OS,-1,lower ratio is benefit
+40,AVADO,OS,-1,lower ratio is benefit
+41,BOLERO-2,OS,-1,lower ratio is benefit
+42,ONTARGET-Baptiste,MACE ,-1,lower ratio is benefit
+43,HORIZON-D'Andrea,Fracture ,-1,lower ratio is benefit
+44,ISAR-REACT5,MACE ,-1,lower ratio is benefit
+45,REDUCE‑AMI,MACE ,-1,lower ratio is benefit
+46,KEYNOTE-189,OS,-1,lower ratio is benefit
+47,INVESTED,MACE ,-1,lower ratio is benefit
+48,MINT,MACE ,-1,lower ratio is benefit
+49,ARISTOTLE-Powell,Stroke,-1,lower ratio is benefit
+50,TRANSFORMS-Signori,Annualized relapse rate,-1,lower ratio is benefit
+51,EUFEST 1,Discontinuation,-1,lower ratio is benefit
+52,EUFEST 2,Discontinuation,-1,lower ratio is benefit
+53,DUPL-LEADER,MACE ,-1,lower ratio is benefit
+54,DUPL-DECLARE-TIMI58,HHF + cardiovascular death ,-1,lower ratio is benefit
+55,DUPL-EMPA-REG,MACE ,-1,lower ratio is benefit
+56,DUPL-CANVAS,MACE ,-1,lower ratio is benefit
+57,DUPL-CARMELINA,MACE ,-1,lower ratio is benefit
+58,DUPL-TECOS,MACE ,-1,lower ratio is benefit
+59,DUPL-SAVOR-TIMI,MACE ,-1,lower ratio is benefit
+60,DUPL-TRITON-TIMI,MACE ,-1,lower ratio is benefit
+61,DUPL-PLATO,MACE ,-1,lower ratio is benefit
+62,DUPL-ARISTOTLE,Stroke,-1,lower ratio is benefit
+63,DUPL-RE-LY,Stroke,-1,lower ratio is benefit
+64,DUPL-ROCKET AF,Stroke,-1,lower ratio is benefit
+65,DUPL-EINSTEIN DVT,VTE ,-1,lower ratio is benefit
+66,DUPL-EINSTEIN PE,VTE ,-1,lower ratio is benefit
+67,DUPL-RE-COVER II,VTE / VTE Related Death ,-1,lower ratio is benefit
+68,DUPL-AMPLIFY,VTE / VTE Related Death ,-1,lower ratio is benefit
+69,DUPL-RECORD1,"DVT, PE, Death ",-1,lower ratio is benefit
+70,DUPL-TRANSCEND,MACE + HHF ,-1,lower ratio is benefit
+71,DUPL-ONTARGET,MACE + HHF ,-1,lower ratio is benefit
+72,DUPL-HORIZON-PFT,Fracture ,-1,lower ratio is benefit
+73,DUPL-DAPA-CKD,ESRD/Death ,-1,lower ratio is benefit
+74,DUPL-PARADIGM-HF,HHF/ Mortality ,-1,lower ratio is benefit
+75,DUPL-PO4334,Asthma exacerbation ,-1,lower ratio is benefit
+76,DUPL-D5896,Asthma related death,-1,lower ratio is benefit
+77,DUPL-IMPACT,COPD exacerbation ,-1,lower ratio is benefit
+78,DUPL-POET-COPD,COPD exacerbation ,-1,lower ratio is benefit
+79,DUPL-INSPIRE,COPD exacerbation ,-1,lower ratio is benefit
+80,DUPL-CAROLINA,MACE ,-1,lower ratio is benefit
+81,DUPL-PRONOUNCE,MACE ,-1,lower ratio is benefit
+82,MiTy,Perinatal events,-1,lower ratio is benefit
+83,EMPA-REG-Yazdanfard,MACE ,-1,lower ratio is benefit
+84,ASSESS,Annualized relapse rate,-1,lower ratio is benefit
+85,BEYOND,Annualized relapse rate,-1,lower ratio is benefit
+86,CONFIRM,Annualized relapse rate,-1,lower ratio is benefit
+87,OPERA,Annualized relapse rate,-1,lower ratio is benefit
+88,REGARD,Annualized relapse rate,-1,lower ratio is benefit
+89,RIFUND-MS,Annualized relapse rate,-1,lower ratio is benefit
+90,TENERE,Annualized relapse rate,-1,lower ratio is benefit
+91,TRANSFORMS-Gavoille,Annualized relapse rate,-1,lower ratio is benefit
+92,STEP-HFpEF DM,Mortality,-1,lower ratio is benefit
+93,SUMMIT,Mortality,-1,lower ratio is benefit
+94,BIG 1-98,Mortality,-1,lower ratio is benefit
+95,CAROLINA-Ko,MACE ,-1,lower ratio is benefit
+96,CARMELINA-Ko,MACE ,-1,lower ratio is benefit
+97,TECOS-Ko,MACE ,-1,lower ratio is benefit
+98,SAVOR-TIMI 53-Ko,MACE ,-1,lower ratio is benefit
+99,DECLARE-TIMI 58-Ko,MACE ,-1,lower ratio is benefit
+100,EMPA-REG-Ko,MACE ,-1,lower ratio is benefit
+101,PRASFIT-ACS,MACE ,-1,lower ratio is benefit
+102,B-31 and N9831,OS,-1,lower ratio is benefit
+103,OPTIMAP,drug survival,1,higher ratio is benefit
+104,KEYNOTE-042,OS,-1,lower ratio is benefit
+105,ARISTOTLE-Himmelreich,Stroke,-1,lower ratio is benefit
+106,ROCKET AF-Himmelreich,Stroke,-1,lower ratio is benefit

@@ -1,0 +1,29 @@
+reference_number,zotero_key,doi,title,container_title,year
+1,L2LBTXZD,10.7326/ANNALS-24-01871,The Target Trial Framework for Causal Inference From Observational Data: Why and When Is It Helpful?,Annals of Internal Medicine,2025
+2,8JR44PN7,10.1038/s41467-026-74999-6,Evaluating bias in target trial emulation for heart failure across statistical and deep learning methods,Nature Communications,2026
+3,7ZY8S9GA,,Overview | NICE real-world evidence framework | Guidance | NICE,,
+4,FWIV2TA9,,Real-World Evidence,FDA,2026
+5,QJYMX93T,,TARGET EU: Comparative effectiveness and safety studies using the target trial emulation and estimand frameworks | HMA-EMA Catalogues of real-world data sources and studies,,
+6,RQBGIU9Z,10.1001/jama.2023.4221,Emulation of Randomized Clinical Trials With Nonrandomized Database Analyses: Results of 32 Clinical Trials,JAMA,2023
+7,V3PTCNYX,10.1136/bmj-2025-086810,Concordance between target trial emulation and randomised controlled trials: systematic review and meta-analysis,BMJ,2026
+8,8C8LTP77,10.1002/sim.5713,Seven myths of randomisation in clinical trials,Statistics in Medicine,2013
+9,VRF4JSSI,10.1002/9781119238614,Statistical Issues in Drug Development,John Wiley & Sons,2021
+10,NT2E2QAE,10.1002/sim.4780030421,"Why do we need some large, simple randomized trials?",Statistics in Medicine,1984
+11,9U7H2V8P,10.1111/1740-9713.01587,Addressing exaggeration of effects from single RCTs,Significance,2021
+12,L9TJV468,10.1056/EVIDoa2300003,A New Look at P Values for Randomized Clinical Trials,NEJM Evidence,2024
+13,9AL4SF9V,10.1136/bmj-2026-100303,Correction: Concordance between target trial emulation and randomised controlled trials: systematic review and meta-analysis,BMJ,2026
+14,DBZ83EYE,10.1136/bmj.311.7003.485,Absence of evidence is not evidence of absence,BMJ,1995
+15,5G4UVDCG,10.1007/s10654-016-0149-3,"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",European Journal of Epidemiology,2016
+16,CIAMIKIK,10.1002/sim.4780060306,Why do we need systematic overviews of randomized trials?,Statistics in Medicine,1987
+17,M4HX725A,,Sifting the evidence-what's wrong with significance tests?,BMJ,2001
+18,X4TFF5HH,10.1002/sim.9992,Evaluating a shrinkage estimator for the treatment effect in clinical trials,Statistics in Medicine,2024
+19,DQV4JGF2,,"The garden of forking paths: Why multiple comparisons can be a problem, even when there is no “ﬁshing expedition” or “p-hacking” and the research hypothesis was posited ahead of time","Department of Statistics, Columbia University",2013
+20,PGZ7EJ5F,10.1007/s10654-025-01249-2,What can be learned when multiple analysts arrive at different estimates,European Journal of Epidemiology,2025
+21,C32APTVH,10.1177/2515245917747646,"Many Analysts, One Data Set: Making Transparent How Variations in Analytic Choices Affect Results",Advances in Methods and Practices in Psychological Science,2018
+22,VK482MS2,10.1097/EDE.0000000000000291,The relation of collapsibility and confounding to faithfulness and stability,Epidemiology,2015
+23,KDBQMS6E,10.1093/aje/kwx344,Association Between Risk-of-Bias Assessments and Results of Randomized Trials in Cochrane Reviews: The ROBES Meta-Epidemiologic Study,American Journal of Epidemiology,2018
+24,T4SIFE2I,10.1001/jama.282.11.1054,The hazards of scoring the quality of clinical trials for meta-analysis,JAMA,1999
+25,IW9EWHZD,10.1371/journal.pone.0159267,Empirical Evidence of Study Design Biases in Randomized Trials: Systematic Review of Meta-Epidemiological Studies,PloS One,2016
+26,7J5WRYV5,10.1136/bmj.l6802,Impact of blinding on estimated treatment effects in randomised clinical trials: meta-epidemiological study,BMJ,2020
+27,639DINFK,10.1186/s13063-023-07706-1,Bad research is not all bad,Trials,2023
+28,G4AWIDYB,10.1136/bmjebm-2026-114575,Target trial emulation lacks the Magic of Randomization: HARKing and terminology can mislead,BMJ Evidence-Based Medicine,2026

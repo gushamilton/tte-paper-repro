@@ -1,0 +1,16 @@
+{
+  "name": "tte-paper-repro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22 <26"
+  },
+  "dependencies": {
+    "@oai/artifact-tool": "2.8.48"
+  },
+  "scripts": {
+    "check:runtime": "node scripts/check_node_dependencies.mjs",
+    "build:workbook": "node scripts/build_supplementary_workbook.mjs"
+  }
+}
