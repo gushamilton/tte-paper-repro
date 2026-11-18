@@ -1,0 +1,45 @@
+== Proportional error only (tau = 0)
+lambda 2.33 (95% CI 1.92 to 2.83); total uncertainty sqrt(1 + lambda^2) = 2.54 times the reported SE (2.17 to 3.00)
+dBIC v primary -1.30; LR primary v proportional only 3.36, P 0.033 (boundary)
+leave-one-study-out: agreement 96/106 (91%); log predictive density v primary -0.3 (SE 2.7)
+
+Table S6
+                                [,1]                         
+model                           Reported confidence intervals
+tau                             -                            
+lambda                          -                            
+total_over_reported_se          -                            
+dBIC_v_primary                  -                            
+median_widening                 -                            
+agree_106                       84 (79%)                     
+agree_new_26                    22 (85%)                     
+ci_excludes_1                   68                           
+hr_0.90_0.85_0.95_calibrated_ci -                            
+hr_0.90_0.85_0.95_p_any_benefit -                            
+hr_0.90_0.88_0.92_calibrated_ci -                            
+                                [,2]                                     
+model                           Constant and proportional error (primary)
+tau                             0.09                                     
+lambda                          1.90                                     
+total_over_reported_se          2.1                                      
+dBIC_v_primary                  0.0                                      
+median_widening                 2.4                                      
+agree_106                       98 (92%)                                 
+agree_new_26                    24 (92%)                                 
+ci_excludes_1                   18                                       
+hr_0.90_0.85_0.95_calibrated_ci 0.72 to 1.12                             
+hr_0.90_0.85_0.95_p_any_benefit 65%                                      
+hr_0.90_0.88_0.92_calibrated_ci 0.75 to 1.09                             
+                                [,3]                   
+model                           Proportional error only
+tau                             0.00                   
+lambda                          2.33                   
+total_over_reported_se          2.5                    
+dBIC_v_primary                  -1.3                   
+median_widening                 2.5                    
+agree_106                       97 (92%)               
+agree_new_26                    25 (96%)               
+ci_excludes_1                   22                     
+hr_0.90_0.85_0.95_calibrated_ci 0.78 to 1.04           
+hr_0.90_0.85_0.95_p_any_benefit 73%                    
+hr_0.90_0.88_0.92_calibrated_ci 0.85 to 0.95           

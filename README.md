@@ -33,6 +33,7 @@ Requires R (4.6) with `ggplot2`, `patchwork` and `metafor`. Outputs are written 
 | Supplementary note 1 and **figure S1**; relation between TTE and RCT estimates and **figure S3**; **table S4** | `R/05_supplement.R` |
 | Simulation study; **table S5** | `R/06_simulation.R` |
 | **Figure S2** (flow diagram) | `R/07_flow_figure.R` |
+| Sensitivity analysis with proportional error only (τ = 0); **table S6** | `R/08_proportional_only.R` |
 
 Table 1 (benchmarking metrics) and table S1 are descriptive and involve no calculation. Table S2 lists the search strategies.
 
