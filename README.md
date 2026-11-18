@@ -1,81 +1,55 @@
-# TTE paper reproducibility pack
+# Empirically calibrated confidence intervals for target trial emulations
 
-Purpose: reproduce every analysis figure, main table, supplementary table and
-registered numerical claim in the final TTE benchmarking paper from one
-validated 106-pair input.
+Code and data for: *Empirically calibrated confidence intervals for target trial emulations: meta-epidemiological meta-regression of 106 emulation-trial pairs* (Woolf, Deas, Arnold, Hartwig, Davey Smith, Hamilton).
 
-The repository deliberately does **not** rebuild the Word manuscript. Figures
-and tables are standalone, inspectable deliverables. Main-figure numbering is
-fixed here as Figures 1–5: the former folded Bland–Altman Figure 4 is omitted
-from the paper, the probability workflow becomes Figure 4, and the probability
-strip plot becomes Figure 5. The folded display remains a diagnostic only.
+Every figure, table and number in the paper and supplement can be reproduced from the files in `data/` with:
 
-## Inputs
-
-- `data/derived/analysis_input_106_pairs.csv`: canonical analysis table.
-- `data/reference/benefit_direction_map.csv`: explicit outcome orientation.
-- `data/reference/bmj_corrected_table_b_published_values.csv`: values at the
-  precision published in the corrected BMJ appendix, used only for validation.
-- `data/reference/trial_design_targets_adjudicated.csv` and
-  `data/reference/trial_target_family_links.csv`: adjudicated target/margin
-  references used only for ST3 and Supplementary Figure S1.
-
-Read `data/PROVENANCE.md` before redistributing any input. The preliminary
-author-shared source and publisher PDFs are intentionally excluded.
-
-## How to run
-
-R package versions are pinned in `renv.lock`; restore them with
-`renv::restore()` before rebuilding. Node and `@oai/artifact-tool` versions are
-pinned in `package.json`; the latter is a private Codex workspace dependency,
-so the workspace dependency runtime must be available rather than fetched from
-the public npm registry. `make node-check` verifies the resolved runtime before
-building the workbook.
-From the repository root:
-
-```sh
-make all
+```r
+source("run_all.R")   # run from the repository folder; about 15 minutes, most of it the simulation
 ```
 
-Individual scripts under `scripts/figures/` and `scripts/tables/` each create
-one obvious paper deliverable. Every script resolves the repository root from
-its own path, so it can be called from any working directory.
+Requires R (4.6) with `ggplot2`, `patchwork` and `metafor`. Outputs are written to `output/`, and each script also writes a short text file of the numbers it produces.
+
+## Data (`data/`)
+
+| File | Contents |
+|---|---|
+| `pairs_106.csv` | The 106 emulation-trial pairs from the systematic review (Wang et al, BMJ 2026; corrected dataset): RCT and TTE estimates with 95% CIs |
+| `pairs_new_26.csv` | The 26 new pairs (locked validation set, published 1 October 2025 to 21 October 2026) |
+| `cochrane_rcts.csv` | One dichotomous efficacy estimate (log ratio and SE) for each of 27,468 RCTs in the Cochrane Database, from the dataset of Schwab, Kreiliger and Held |
+| `review_adjudication_log.csv`, `review_rules.csv`, `review_verification_comparison.csv` | Reviewers' decisions for the new pairs, the rules used to resolve disagreements, and the blind re-extraction check |
+| `search_flow.csv` | Record counts for the flow diagram |
+
+`benefit_direction` is −1 when a ratio below 1 indicates benefit. All analyses use log ratios oriented so that values below 0 favour the first-listed treatment; SEs are calculated from the 95% CIs. `data-raw/make_data.R` shows how these files were made from the source datasets.
 
 ## Outputs
 
-- `results/figures/`: main Figures 1–5 (`.png` and `.pdf`).
-- `results/supplementary/`: Supplementary Figures S1–S6 and the single
-  `Supplementary_Tables_ST1-ST5.xlsx` workbook with sheets ST1–ST5.
-- `results/workbook_sources/`: stable, flat ST1–ST5 CSV inputs consumed by the
-  workbook builder; each row includes `record_type`, `source`, and `note`.
-- `results/tables/`: main Tables 1–2 as CSV.
-- `results/data/`: analysis-ready probabilities, numerical summaries and the
-  machine-readable metric registry used for verification.
-- `results/diagnostics/`: folded Bland–Altman and other non-paper diagnostics.
-- `references/zotero_citation_manifest.csv`: ordered live-Word citation numbers,
-  Zotero item keys and identifiers used in the final manuscript copy.
+| Output | Script |
+|---|---|
+| Results: pairs, agreement, meta-regression, calibrated intervals, leave-one-study-out validation; **table S3** | `R/01_model.R` |
+| Distribution of true effects in Cochrane trials (box 1, supplementary methods) | `R/02_cochrane_prior.R` |
+| **Figure 1**, **figure 2**, **figure 3**, **box 1 figure**, **table 2** | `R/03_main_figures_tables.R` |
+| Validation in the 26 new pairs; **figure S4** | `R/04_validation.R` |
+| Supplementary note 1 and **figure S1**; relation between TTE and RCT estimates and **figure S3**; **table S4** | `R/05_supplement.R` |
+| Simulation study; **table S5** | `R/06_simulation.R` |
+| **Figure S2** (flow diagram) | `R/07_flow_figure.R` |
 
-The five workbook sheets consolidate the manuscript's earlier S1–S8 tables:
+Table 1 (benchmarking metrics) and table S1 are descriptive and involve no calculation. Table S2 lists the search strategies.
 
-1. ST1: pair-level practical null, directional and all-pair findings.
-2. ST2: reverse conditioning, close emulations and unregularised sensitivities.
-3. ST3: trial targets/margins and exact-endpoint sensitivity.
-4. ST4: van Zwet mixture specification and graded prior sensitivity.
-5. ST5: 2×2 regularisation diagnostic, explicitly labelled estimand-changing.
+`R/functions.R` holds the shared code: the meta-regression likelihood, calibration, agreement and the distribution of true effects.
 
-## Verification
+## The model in brief
 
-```sh
-make verify
-```
+For pair *i*, the RCT log ratio is the true effect plus sampling error, and the TTE log ratio is the true effect plus sampling error plus additional error, *b<sub>i</sub>* ~ N(0, τ² + λ²SE²). The additional error has a constant part (τ) and a part proportional to the TTE's reported SE (λ). True effects are normally distributed across pairs. The calibrated standard error of a TTE is
 
-This validates corrected-data provenance, rebuilds every deliverable (including
-the combined Excel workbook), checks
-all values in `config/paper_claims.csv`, verifies the corrected study-level
-clustering (49 source studies, not 106 pair identifiers), checks Excel sheet
-contracts, and writes `results/verification_report.txt`. A non-zero exit status
-means the pack must not be used for the manuscript.
+  √((1 + λ²) × SE² + τ²),  with τ = 0.092 and λ = 1.90 estimated in the 106 pairs,
 
-`make deliver-workbook` explicitly copies the verified workbook to
-`../outputs/final_submission`. Normal builds and `make verify` write only inside
-this repository.
+and its calibrated 95% confidence interval is the estimate ± 1.96 calibrated SEs on the log scale.
+
+## Earlier versions
+
+The code for earlier versions of the analysis is kept under the git tag `archive-2026-08`.
+
+## Licence
+
+MIT (code). The pair-level data are derived from published studies; the Cochrane data are from Schwab, Kreiliger and Held.

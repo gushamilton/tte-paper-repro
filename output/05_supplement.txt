@@ -1,0 +1,21 @@
+Pearson r, TTE practical null >= 80% (n = 35): -0.03 (95% CI -0.36 to 0.31)
+Pearson r, other pairs (n = 71): 0.66 (95% CI 0.51 to 0.78)
+Pearson r, all pairs (log scale): 0.67
+pooled ratio of ratios (TTE/RCT), observed pairing: 0.96 (95% CI 0.91 to 1.02); mean |log ratio of ratios| 0.22
+pooled ratio of ratios (TTE/RCT), permuted pairing: 0.92 (95% CI 0.81 to 1.04); mean |log ratio of ratios| 0.40
+between-pair variance 0.030; I2 73% (study and pair levels combined)
+  between-pair variance 95% CI 0.017 to 0.052
+mean |TTE - RCT|: pairs with average effect within 0.80-1.25 0.15 (n = 59), others 0.30 (n = 47); TTE larger in 60 of 106
+
+slope of RCT on TTE (error in both; study-level bootstrap): 0.57 (95% CI 0.43 to 0.73)
+weighted least squares ignoring TTE error: 0.28 (0.17 to 0.40)
+
+Table S4 (best estimate, probability of a true benefit greater than 20%)
+            reported All Cochrane RCTs Precision-dependent SE 0.05 to 0.25
+ 0.90 (0.85 to 0.95)          1.00, 6%            1.00, 7%        1.00, 5%
+ 0.70 (0.60 to 0.82)         0.78, 54%           0.78, 54%       0.81, 49%
+ 0.50 (0.35 to 0.71)         0.67, 64%           0.76, 56%       0.78, 52%
+ SE 0.07 to 0.15  van Zwet      Flat
+        0.99, 4%  0.95, 4% 0.90, 14%
+       0.84, 40% 0.81, 46% 0.70, 75%
+       0.85, 43% 0.68, 69% 0.50, 88%

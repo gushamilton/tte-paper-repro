@@ -1,0 +1,62 @@
+== Emulation-trial pairs
+106 pairs from 49 studies
+  Cardiometabolic: 55 pairs, 21 studies
+  Other: 32 pairs, 18 studies
+  Oncology: 19 pairs, 12 studies
+median SE: RCT 0.10, TTE 0.10
+TTE favours first-listed treatment: 84 (79%); TTE 95% CI excludes 1: 68 (64%)
+agreement with reported SEs: 84/106 (79%); mean difference TTE - RCT -0.05
+
+== Models (table S3)
+                                   model parameters log_likelihood   dBIC
+                     No additional error          2         -97.24 130.59
+                     Constant error only          3         -29.61   0.00
+                  Constant error + shift          4         -27.34   0.11
+                  Constant error + scale          4         -27.28  -0.01
+    Constant error + step away from null          4         -29.49   4.42
+          Constant error + shift + scale          5         -26.87   3.84
+           Constant error + scale + step          5         -24.43  -1.03
+ Constant + proportional error (primary)          4         -20.40 -13.77
+                       Proportional only          3         -22.08 -15.07
+                    Power function of SE          4         -19.25 -16.06
+                         Primary + shift          5         -19.44 -11.02
+                         Primary + scale          5         -20.39  -9.12
+                 Primary + shift + scale          6         -18.92  -7.39
+ shift_a scale_beta step_c   tau lambda gamma
+      NA         NA     NA 0.000   0.00    NA
+      NA         NA     NA 0.193   0.00    NA
+  -0.052         NA     NA 0.190   0.00    NA
+      NA       1.23     NA 0.186   0.00    NA
+      NA         NA  0.013 0.193   0.00    NA
+  -0.030       1.14     NA 0.187   0.00    NA
+      NA       1.65 -0.122 0.167   0.00    NA
+      NA         NA     NA 0.092   1.90    NA
+      NA         NA     NA 0.000   2.33    NA
+      NA         NA     NA 0.227   0.00  0.66
+  -0.028         NA     NA 0.091   1.87    NA
+      NA       1.02     NA 0.093   1.88    NA
+  -0.043       0.86     NA 0.078   2.01    NA
+
+constant error: tau 0.193 (95% CI 0.155 to 0.240); mu -0.197, omega 0.224; LR vs no additional error 135.3, P 1.5e-31
+Constant error + shift: LR 4.55, P 0.03
+Constant error + scale: LR 4.67, P 0.03
+  shift 95% CI -0.100 to -0.005; scale 95% CI 1.03 to 1.47
+
+== Primary model: constant + proportional error
+LR vs constant error 18.4, P 8.8e-06; dAIC -16.4; dBIC -13.8
+tau 0.092 (95% CI 0.000 to 0.155); lambda 1.901 (1.265 to 2.581)
+total uncertainty = sqrt(1 + lambda^2) = 2.15 times the reported SE (1.61 to 2.77)
+Primary + shift: estimate -0.03, LR P 0.166
+Primary + scale: estimate 1.02, LR P 0.895
+both terms: ratio of ratios 0.96 (95% CI 0.91 to 1.01), slope 0.86 (0.61 to 1.15); LR 2.95 on 2 df, P 0.23
+
+== Calibrated confidence intervals (106 pairs)
+median TTE SE 0.095 -> 0.225; calibrated intervals a median of 2.4 times wider
+agreement with calibrated SEs: 98/106 (92%, 95% CI 86% to 97%)
+TTE 95% CI excludes 1: 68 reported, 18 calibrated
+narrowest possible calibrated interval: estimate x 0.83 to x 1.20
+
+== Leave-one-study-out validation
+primary: agreement 98/106 (92%); tau 0.07 to 0.12; lambda 1.61 to 2.04
+constant error: agreement 99/106 (93%); tau 0.178 to 0.218
+log predictive density, primary vs constant error: 8.0 (SE across studies 6.8)

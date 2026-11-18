@@ -1,0 +1,58 @@
+Figure 2A
+                 lab                                              type
+ 0.85 (0.83 to 0.87)                                          Reported
+ 0.85 (0.80 to 0.90)                                          Reported
+ 0.85 (0.71 to 1.02)                                          Reported
+ 0.85 (0.83 to 0.87)                                        Calibrated
+ 0.85 (0.80 to 0.90)                                        Calibrated
+ 0.85 (0.71 to 1.02)                                        Calibrated
+ 0.85 (0.83 to 0.87) Calibrated and adjusted for typical trial effects
+ 0.85 (0.80 to 0.90) Calibrated and adjusted for typical trial effects
+ 0.85 (0.71 to 1.02) Calibrated and adjusted for typical trial effects
+                 txt
+        0.83 to 0.87
+        0.80 to 0.90
+        0.71 to 1.02
+        0.70 to 1.03
+        0.68 to 1.06
+        0.55 to 1.31
+ 0.92 (0.73 to 1.01)
+ 0.96 (0.71 to 1.04)
+ 1.00 (0.62 to 1.22)
+
+Figure 2B
+[1] "Reported\n0.85 (0.80 to 0.90); P(true HR < 1) 100%"                           
+[2] "Calibrated for TTE error\n0.85 (0.68 to 1.06); P(true HR < 1) 93%"            
+[3] "Combined with Cochrane trial effects\n0.96 (0.71 to 1.04); P(true HR < 1) 75%"
+
+Figure 3: calibrated SE for a reported SE of 0.05 = 0.142
+  HR 0.7 | No assumption about typical effects | Reported SE: 100%
+  HR 0.7 | No assumption about typical effects | Calibrated SE: 83%
+  HR 0.7 | True effects distributed as in Cochrane trials | Reported SE: 100%
+  HR 0.7 | True effects distributed as in Cochrane trials | Calibrated SE: 72%
+  HR 0.8 | No assumption about typical effects | Reported SE: 50%
+  HR 0.8 | No assumption about typical effects | Calibrated SE: 50%
+  HR 0.8 | True effects distributed as in Cochrane trials | Reported SE: 48%
+  HR 0.8 | True effects distributed as in Cochrane trials | Calibrated SE: 30%
+flat prior, P(true HR < 0.8) for 0.70 (0.60 to 0.82): reported 95%, calibrated 75%
+flat prior, P(true HR < 0.8) for 0.50 (0.35 to 0.71): reported 100%, calibrated 88%
+
+Table 2
+            reported reported_se calibrated_se calibrated_ci
+ 0.90 (0.88 to 0.92)       0.011         0.095  0.75 to 1.09
+ 0.90 (0.85 to 0.95)       0.028         0.111  0.72 to 1.12
+ 0.90 (0.75 to 1.08)       0.093         0.220  0.58 to 1.39
+ 0.70 (0.60 to 0.82)       0.080         0.194  0.48 to 1.02
+ 0.60 (0.45 to 0.80)       0.147         0.328  0.32 to 1.14
+ 0.50 (0.35 to 0.71)       0.180         0.398  0.23 to 1.09
+       best_estimate p_any_benefit p_benefit_gt_20 p_benefit_gt_20_reported_se
+ 1.00 (0.78 to 1.05)           67%              4%                          0%
+ 1.00 (0.76 to 1.07)           65%              6%                          0%
+ 1.00 (0.65 to 1.28)           59%             13%                          4%
+ 0.78 (0.51 to 1.03)           86%             54%                         94%
+ 0.77 (0.37 to 1.15)           82%             54%                         96%
+ 0.67 (0.29 to 1.15)           85%             64%                         99%
+table 2 footnote: calibrated SE = sqrt(4.61 x SE^2 + 0.092^2)
+
+Box 1 (constant-error model, N(-0.197, 0.224^2)): benefit > 20% 45%; larger than 25% either way 48%
+Box 1 (primary model, true effects N(-0.186, 0.200^2)): benefit > 20% 43%; larger than 25% either way 45%

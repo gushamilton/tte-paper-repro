@@ -1,0 +1,6 @@
+26 new pairs from 21 studies; preprints: 4 studies
+agreement: reported 22 (85%), calibrated 24 (92%)
+disagree after calibration: DIG, MONALEESA-2-Kong; agree only after calibration: KEYNOTE-522, RECOVERY-IMV
+calibrated intervals a median of 2.26 times wider
+new pairs alone: tau 0.000, lambda 2.04; LR vs constant error 10.7, P 0.00053
+log predictive density, primary vs constant error (parameters from the 106 pairs): 6.5 (SE 5.4)

@@ -1,0 +1,8 @@
+rule,description
+R1,"Ratio measures (HR, RR, OR, rate ratio) may differ between TTE and RCT, as in the BMJ review"
+R2,"Where the TTE reports an estimate on the same scale as the trial's published estimate, use it (estimate most closely aligned to the trial)"
+R3,"Studies emulating several trials contribute one pair per emulated trial, as in the BMJ review"
+R4,Study must be a target trial emulation of a named RCT (BMJ: 'not trial emulation' excluded)
+R5,Cut-off applies to the first full report (journal article or preprint) on or after 1 Oct 2025; earlier abstracts do not count
+R6,Estimate closest to the trial's eligibility criteria and follow-up (BMJ rule)
+R7,Trial values from the trial's primary publication

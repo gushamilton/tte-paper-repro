@@ -1,0 +1,12 @@
+box,x,y,text
+db_id,30,92,"Databases (1 Oct 2025 to 21 Oct 2026)\nPubMed 1,183; Europe PMC and OpenAlex 5,436\n(6,619 records)"
+om_id,72,92,"Other methods: citation searching, full-text search,\npreprints, conference proceedings\n(11,817 unique records in window)"
+db_screen,30,76,"Records screened: 3,439 (3,180 duplicates removed)\nExcluded at title/abstract: 3,353"
+om_screen,72,76,"Records screened: 3,324 (1,979 duplicates;\n6,514 removed by rule-based prefilter)\nExcluded at title/abstract: 3,033"
+db_full,30,60,"Full text assessed: 82 (4 not retrieved)\nExcluded: 64"
+om_full,72,60,"Full text assessed: 291\nExcluded: 220; not assessed further: 65;\nabstract only: 3"
+auto,51,44,"Pairs identified by automated screening and extraction: 25 pairs from 21 studies\n+ 1 pair missed by the pipeline and added for review (EXCEED)"
+review,51,28,"26 candidate pairs reviewed independently by two reviewers (BW, GD) against the source papers\nAgreed on 21 of 26 include/exclude decisions; 5 disagreements adjudicated (FH) using the review's rules"
+excluded,18,13,"Excluded: 1 pair\nKEYNOTE-010: not a target trial emulation"
+changed,84,13,"Changed or added: 2 pairs\nSEPRA: odds ratio vs odds ratio\nBOREAS: second trial emulated in the LIBERTY/QUEST paper"
+locked,51,2,"Locked validation set: 26 pairs from 21 studies"

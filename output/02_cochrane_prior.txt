@@ -1,0 +1,7 @@
+27468 RCTs from 3720 reviews; median SE 0.648
+All RCTs (primary)                 weights 0.23/0.18/0.08/0.52; SDs 0.00/0.31/1.87/0.97; true HR < 0.8: 29%; |effect| > 25%: 58%
+  share of true effects essentially zero (SD < 0.01): 23%
+RCTs with SE 0.05 to 0.25 (n = 2339) weights 0.30/0.25/0.34/0.12; SDs 0.00/0.26/0.51/1.13; true HR < 0.8: 21%; |effect| > 25%: 42%
+RCTs with SE 0.07 to 0.15 (n = 582) weights 0.27/0.30/0.32/0.10; SDs 0.01/0.16/0.44/1.19; true HR < 0.8: 17%; |effect| > 25%: 34%
+precision-dependent: gamma 0.49 (SE 0.013); evaluated at SE 0.105 (median benchmark trial)
+  precision-dependent at that SE   weights 0.23/0.67/0.10/0.00; SDs 0.00/0.38/0.70/1.55; true HR < 0.8: 22%; |effect| > 25%: 45%
