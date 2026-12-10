@@ -3,7 +3,7 @@ lambda 2.33 (95% CI 1.92 to 2.83); total uncertainty sqrt(1 + lambda^2) = 2.54 t
 dBIC v primary -1.30; LR primary v proportional only 3.36, P 0.033 (boundary)
 leave-one-study-out: agreement 96/106 (91%); log predictive density v primary -0.3 (SE 2.7)
 
-Table S6
+Table S5
                                 [,1]                         
 model                           Reported confidence intervals
 tau                             -                            

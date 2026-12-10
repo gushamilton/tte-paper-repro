@@ -4,3 +4,8 @@ disagree after calibration: DIG, MONALEESA-2-Kong; agree only after calibration:
 calibrated intervals a median of 2.26 times wider
 new pairs alone: tau 0.000, lambda 2.04; LR vs constant error 10.7, P 0.00053
 log predictive density, primary vs constant error (parameters from the 106 pairs): 6.5 (SE 5.4)
+
+== Sensitivity analyses (validation set)
+  Peer-reviewed journal articles only              21 pairs: 19/21 (90%) -> 19/21 (90%); delta LPD +2.6
+  Excluding 7 studies with pre-Oct 2025 disclosures 16 pairs: 12/16 (75%) -> 14/16 (88%); delta LPD +7.7
+  Database-search hits only                        23 pairs: 19/23 (83%) -> 21/23 (91%); delta LPD +6.1

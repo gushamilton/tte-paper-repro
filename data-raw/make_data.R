@@ -8,9 +8,20 @@ out <- data.frame(pair_id = p$pair_id, study_id = p$source_study_id, trial = p$t
   rct_est = p$rct_estimate, rct_lo = p$rct_ci_lower, rct_hi = p$rct_ci_upper, tte_est = p$tte_estimate, tte_lo = p$tte_ci_lower, tte_hi = p$tte_ci_upper)
 write.csv(out, "data/pairs_106.csv", row.names = FALSE)
 v <- read.csv(file.path(P, "validation_locked/validation_pairs_locked.csv"))
+prior_studies <- c(
+  U92 = "ISPE 2025 oral abstract 6E-03 (Aug 2025)",
+  U70 = "medRxiv preprint 10.1101/2024.11.28.24317254 (Nov 2024)",
+  U73 = "Irish Association of Pharmacologists 2024 abstract T-02 (Nov 2024)",
+  U77 = "ELCC 2025 abstract 20P / BWCR poster (Mar 2025)",
+  U71 = "medRxiv preprint 10.1101/2025.06.16.25329708 (Jun 2025)",
+  U85 = "SSRN precursor 10.2139/ssrn.5801897 (2025) / conference abstract",
+  U67 = "ISPE 2025 oral abstract 6C-03 (Aug 2025)"
+)
 out <- data.frame(pair_id = v$pair_id, study_id = v$source_study_id, trial = v$trial, outcome = v$outcome, measures = v$measure_tte_vs_rct,
-  tte_author = v$tte_first_author, tte_year = v$tte_year, tte_doi = v$tte_doi, publication_type = v$tte_publication_type, rct_reference = v$rct_reference,
-  benefit_direction = v$benefit_direction,
+  tte_author = v$tte_first_author, tte_year = v$tte_year, tte_doi = v$tte_doi, publication_type = v$tte_publication_type, how_found = v$how_found,
+  prior_disclosure_pre_oct2025 = as.integer(v$source_study_id %in% names(prior_studies)),
+  prior_disclosure_note = ifelse(v$source_study_id %in% names(prior_studies), unname(prior_studies[v$source_study_id]), ""),
+  rct_reference = v$rct_reference, benefit_direction = v$benefit_direction,
   rct_est = v$rct_estimate, rct_lo = v$rct_ci_lower, rct_hi = v$rct_ci_upper, tte_est = v$tte_estimate, tte_lo = v$tte_ci_lower, tte_hi = v$tte_ci_upper)
 write.csv(out, "data/pairs_new_26.csv", row.names = FALSE)
 a <- read.csv(file.path(P, "validation_locked/adjudication_log.csv"))           # decisions only; reviewers' informal notes are not included

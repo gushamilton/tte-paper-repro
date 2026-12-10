@@ -1,4 +1,4 @@
-# Sensitivity analysis: all additional error proportional to the reported TTE standard error (tau = 0); table S6.
+# Sensitivity analysis: all additional error proportional to the reported TTE standard error (tau = 0); table S5.
 source("R/functions.R")
 d <- read_pairs("data/pairs_106.csv"); v <- read_pairs("data/pairs_new_26.csv"); EP <- readRDS("output/cochrane_prior.rds")$all
 P <- readRDS("output/primary_model.rds"); sink("output/08_proportional_only.txt", split = TRUE)
@@ -16,7 +16,7 @@ loso <- sapply(unique(d$study_id), function(s) { tr <- d[d$study_id != s, ]; te 
 say("leave-one-study-out: agreement %d/106 (%.0f%%); log predictive density v primary %.1f (SE %.1f)",
     sum(loso["agree", ]), 100 * sum(loso["agree", ]) / 106, sum(loso["dlpd", ]), sqrt(ncol(loso)) * sd(loso["dlpd", ]))
 
-## Table S6: reported, primary and proportional-only calibration
+## Table S5: reported, primary and proportional-only calibration
 row <- function(lab, f) {
   cs <- if (is.null(f)) d$st else cal_se(d$st, f); cv <- if (is.null(f)) v$st else cal_se(v$st, f)
   ex <- sapply(list(c(.9, .85, .95), c(.9, .88, .92)), function(e) { s <- se_ci(e[2], e[3]); if (is.null(f)) return("-"); c2 <- cal_se(s, f)
@@ -28,6 +28,6 @@ row <- function(lab, f) {
     agree_106 = sprintf("%d (%.0f%%)", sum(agrees(d, cs)), 100 * mean(agrees(d, cs))), agree_new_26 = sprintf("%d (%.0f%%)", sum(agrees(v, cv)), 100 * mean(agrees(v, cv))),
     ci_excludes_1 = sum(abs(d$t) / cs > 1.96), hr_0.90_0.85_0.95_calibrated_ci = ex[1], hr_0.90_0.85_0.95_p_any_benefit = p1, hr_0.90_0.88_0.92_calibrated_ci = ex[2])
 }
-s6 <- rbind(row("Reported confidence intervals", NULL), row("Constant and proportional error (primary)", P), row("Proportional error only", Q))
-say("\nTable S6"); print(t(s6), quote = FALSE); write.csv(s6, "output/table_S6.csv", row.names = FALSE)
+s5 <- rbind(row("Reported confidence intervals", NULL), row("Constant and proportional error (primary)", P), row("Proportional error only", Q))
+say("\nTable S5"); print(t(s5), quote = FALSE); write.csv(s5, "output/table_S5.csv", row.names = FALSE)
 sink()

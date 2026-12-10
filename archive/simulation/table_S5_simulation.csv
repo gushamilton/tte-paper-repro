@@ -1,0 +1,9 @@
+"scenario","coverage_reported","coverage_calibrated","calibrated_precise_middle_imprecise","constant_only_precise_imprecise","tau_true","tau_est","lambda_true","lambda_est","naive_slope"
+"Fitted model",55.3,94.3,"93.6 / 94.7 / 94.5","99.4 / 78.8",0.092,0.091,1.9,1.89,0.39
+"No additional error",95,95.9,"96.3 / 95.8 / 95.5","96.3 / 95.1",0,0,0,0,0.78
+"Constant error only",58.1,94.7,"94 / 94.6 / 95.6","94.5 / 94.9",0.193,0.188,0,0,0.45
+"Average bias (10%)",49.9,94.3,"94.1 / 94.5 / 94.2","99.3 / 80.6",0.092,0.132,1.9,1.88,0.39
+"Exaggeration (beta = 1.3)",51.9,95.1,"95 / 95.4 / 94.8","99.5 / 81.4",0.092,0.13,1.9,1.92,0.4
+"Heavy-tailed error",62.5,93.9,"93.1 / 94.4 / 94.2","98.4 / 82.8",0.092,0.081,1.9,1.84,0.4
+"TTE pulled towards known trial result",70.1,90.1,"86.8 / 91 / 92.6","92.7 / 82.3",0.092,0.047,1.9,1.04,0.59
+"Error shared within study",55.3,93.6,"92.7 / 94.2 / 94.1","99.1 / 78.2",0.092,0.088,1.9,1.86,0.41

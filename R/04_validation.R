@@ -11,6 +11,17 @@ fa <- fit_model(v); fc <- fit_model(v, "tau"); t <- lr_test(fc, fa, TRUE)
 say("new pairs alone: tau %.3f, lambda %.2f; LR vs constant error %.1f, P %.5f", fa$tau, fa$lambda, t[1], t[2])
 dl <- log_pred(v, P) - log_pred(v, C)
 say("log predictive density, primary vs constant error (parameters from the 106 pairs): %.1f (SE %.1f)", sum(dl), sqrt(length(dl)) * sd(dl))
+
+say("\n== Sensitivity analyses (validation set)")
+sub_check <- function(lab, keep) {
+  d <- v[keep, ]; r0 <- sum(agrees(d, d$st)); r1 <- sum(agrees(d, cal_se(d$st, P)))
+  d_lpd <- sum(log_pred(d, P) - log_pred(d, C))
+  say("  %-48s %2d pairs: %d/%d (%.0f%%) -> %d/%d (%.0f%%); delta LPD %+.1f",
+      lab, nrow(d), r0, nrow(d), 100 * r0 / nrow(d), r1, nrow(d), 100 * r1 / nrow(d), d_lpd)
+}
+sub_check("Peer-reviewed journal articles only", grepl("^Journal article", v$publication_type))
+sub_check("Excluding 7 studies with pre-Oct 2025 disclosures", v$prior_disclosure_pre_oct2025 == 0)
+sub_check("Database-search hits only", !grepl("^Other methods", v$how_found))
 sink()
 # Figure S4
 v$k <- rank(-v$r, ties.method = "first"); v$lab <- sub(" \\(.*", "", v$trial); v$lab <- sub("-Kong|-Ryan|-Chen", "", v$lab)
