@@ -1,0 +1,42 @@
+== 1. Coding-invariance of primary model (200 random sign-flips)
+        tau lambda   mult   agree    ror  slope
+0%   0.0948 1.8081 2.0662 92.4528 0.9421 0.8976
+5%   0.0995 1.8295 2.0850 92.4528 0.9654 0.9663
+25%  0.1002 1.8433 2.0971 92.4528 0.9873 0.9815
+50%  0.1005 1.8469 2.1003 92.4528 1.0016 0.9858
+75%  0.1008 1.8507 2.1036 92.4528 1.0163 0.9921
+95%  0.1018 1.8601 2.1119 92.4528 1.0398 1.0106
+100% 0.1036 1.8917 2.1397 92.4528 1.0765 1.0366
+mean 0.1005 1.8464 2.0998 92.4528 1.0025 0.9866
+sd   0.0008 0.0098 0.0086  0.0000 0.0226 0.0149
+
+== Strictly sign-invariant primary model (mu = 0)
+mu=0: tau 0.1005, lambda 1.8470, mult 2.100, calibrated agreement 92.5%
+
+== Coding-invariant exaggeration tests on primary model
+Primary + scale: beta 1.015, LR 0.02, P 0.895 (tau 0.093, lambda 1.885)
+Primary + step:  c -0.0098, LR 0.16, P 0.685 (tau 0.092, lambda 1.917)
+
+== Selective inversion artifact check (Sterne 2018)
+Selective inversion on TTE (<1): primary tau 0.079, lambda 1.851 | +a+beta ROR 0.90, slope 0.73
+Selective inversion on RCT (<1): primary tau 0.097, lambda 2.025 | +a+beta ROR 1.04, slope 1.11
+
+== 2. Cochrane prior agreement and RMSE check (106 training & 26 validation pairs)
+         dataset   n                         method agreement_pct
+  Training (106) 106       Reported SE (flat prior)          79.2
+  Training (106) 106   Reported SE + Cochrane prior          78.3
+  Training (106) 106     Calibrated SE (flat prior)          92.5
+  Training (106) 106 Calibrated SE + Cochrane prior          94.3
+ Validation (26)  26       Reported SE (flat prior)          84.6
+ Validation (26)  26   Reported SE + Cochrane prior          84.6
+ Validation (26)  26     Calibrated SE (flat prior)          92.3
+ Validation (26)  26 Calibrated SE + Cochrane prior          96.2
+ median_se_or_post_sd rmse_vs_rct
+                0.095       0.306
+                0.079       0.305
+                0.225       0.306
+                0.191       0.297
+                0.129       0.458
+                0.130       0.420
+                0.292       0.458
+                0.252       0.338

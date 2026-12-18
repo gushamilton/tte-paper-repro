@@ -1,0 +1,9 @@
+"dataset","n","method","agreement_pct","median_se_or_post_sd","rmse_vs_rct"
+"Training (106)",106,"Reported SE (flat prior)",79.2,0.095,0.306
+"Training (106)",106,"Reported SE + Cochrane prior",78.3,0.079,0.305
+"Training (106)",106,"Calibrated SE (flat prior)",92.5,0.225,0.306
+"Training (106)",106,"Calibrated SE + Cochrane prior",94.3,0.191,0.297
+"Validation (26)",26,"Reported SE (flat prior)",84.6,0.129,0.458
+"Validation (26)",26,"Reported SE + Cochrane prior",84.6,0.13,0.42
+"Validation (26)",26,"Calibrated SE (flat prior)",92.3,0.292,0.458
+"Validation (26)",26,"Calibrated SE + Cochrane prior",96.2,0.252,0.338
